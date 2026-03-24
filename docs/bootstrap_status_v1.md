@@ -29,6 +29,7 @@ Implemented in this repo:
 - Granite/Docling doctag bridge + optional analyzer adapter
 - end-to-end `PdfVlmBackend` that normalizes into `DocumentIR`
 - focused unit/integration tests for the migrated path
+- stable public API entrypoints for downstream `docwright.document` integration
 
 ## Progress snapshot
 
@@ -50,7 +51,7 @@ After this checkpoint, likely next steps are:
 1. add real-PDF fixture coverage beyond synthetic tests
 2. migrate outlines/bookmarks/destination enrichment if needed
 3. add packaging/optional dependency docs for pdf/vlm extras
-4. expose stable public entrypoints for downstream `docwright-core` consumption
+4. broaden supported source kinds behind the new public API when ready
 
 ## Immediate restart rule
 
@@ -59,3 +60,7 @@ When resuming work:
 2. read `docs/execution_checklist_v1.md`
 3. confirm v1 checklist is complete
 4. start a new checklist/doc for the next milestone instead of reopening completed items
+
+## Additional completed checklist
+
+- `docs/public_api_integration_checklist_v1.md`

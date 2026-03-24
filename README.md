@@ -55,6 +55,24 @@ For real integrations you will typically want:
 - `pypdfium2` for PDF rendering/extraction
 - `openai` + `httpx` for OpenAI-compatible VLM endpoints
 
+
+## Stable public API
+
+This repo now exposes a small stable downstream-facing API:
+
+```python
+from docwright_document import ir_converter
+
+payload = ir_converter("paper.pdf")
+```
+
+Current behavior:
+- `ir_converter(...)` is the public entrypoint expected by `docwright.document`
+- default output is a plain Python payload (`dict`)
+- use `output="model"` to receive the `DocumentIR` object directly
+- the current stable public path is PDF-only
+- advanced callers may inject a backend or analyzer explicitly
+
 ## Development
 
 ```bash
