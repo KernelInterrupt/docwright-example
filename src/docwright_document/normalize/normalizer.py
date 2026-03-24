@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 
 from docwright_document.ingest.parsed_document import ParsedBlock, ParsedDocument, ParsedRelation
 from docwright_document.ir.models import (
@@ -138,7 +138,7 @@ class ParsedDocumentNormalizer:
             reading_order=reading_order,
             localized_evidence=localized_evidence,
             relations=relations,
-            created_at=datetime.now(UTC).isoformat(),
+            created_at=datetime.now(timezone.utc).isoformat(),
         )
 
 
