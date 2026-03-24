@@ -1,0 +1,35 @@
+[project]
+name = "docwright-document"
+version = "0.1.0"
+description = "Document ingestion and PDF-to-IR layer for DocWright"
+requires-python = ">=3.11"
+readme = "README.md"
+authors = [
+  { name = "DocWright" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["pypdfium2>=4.30"]
+vlm = [
+  "httpx>=0.27",
+  "openai>=1.0",
+]
+full = [
+  "pypdfium2>=4.30",
+  "httpx>=0.27",
+  "openai>=1.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100

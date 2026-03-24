@@ -1,0 +1,1 @@
+"""DocWright Document package scaffold."""
